@@ -1,0 +1,13 @@
+Create a simple HTML page that contains:
+
+A main heading with your full name.
+
+A paragraph introducing yourself (4–6 sentences).
+
+An ordered list of your top 5 favorite foods.
+
+An unordered list of your hobbies.
+
+An image of your favorite animal or place.
+
+A second heading titled "My Goals as a Frontend Developer" followed by a short paragraph.
