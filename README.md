@@ -16,10 +16,15 @@ A second heading titled "My Goals as a Frontend Developer" followed by a short p
 # How to add github stream 
 https://github.com/johnsmccain/TheBuidl-c4.git
 
-echo "# hhhh" >> README.md
+
 git init
-git add README.md
+git add .
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/johnsmccain/hhhh.git
+git remote add origin https://github.com/johnsmccain/TheBuidl-c4.git
 git push -u origin main
+
+
+
+git config --global user.email "johnsdanlami@gmail.com"
+git config --global user.name "johnsmccain"
