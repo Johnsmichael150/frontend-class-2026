@@ -10,4 +10,16 @@ An unordered list of your hobbies.
 
 An image of your favorite animal or place.
 
-A second heading titled "My Goals as a Frontend Developer" followed by a short paragraph.
+A second heading titled "My Goals as a Frontend Developer" followed by a short paragraph.# frontend-cohort3
+
+
+# How to add github stream 
+https://github.com/johnsmccain/TheBuidl-c4.git
+
+echo "# hhhh" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/johnsmccain/hhhh.git
+git push -u origin main
